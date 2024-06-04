@@ -1,1 +1,1 @@
-Aplicativo sobre o jogo get force gemni, que é um jogo de tiro em terceira pessoa com elementos de shoot 'em up e ação e aventura em que o jogador controla o protagonista em um ambiente 3D. O jogo coloca grande ênfase em atirar em um grande número de inimigos enquanto o jogador desvia de seus ataques.
+Home
